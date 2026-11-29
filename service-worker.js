@@ -1,5 +1,5 @@
-const version = '012611906b1e3ee8d6efe40321fb3c1e8b1d5be093b2cd76c24d5e3f9c16bd58';
-const files = ["assets/index-C3NLsYNL.js","assets/index-CqgB0dES.css","assets/roboto-latin-400-normal-068yxgMN.woff","assets/roboto-latin-400-normal-CNwBRw8h.woff2","assets/roboto-latin-500-normal-CC5nhZkh.woff","assets/roboto-latin-500-normal-CkrA1NAy.woff2","assets/trip-sheet-DhF-mjJo.js","icons/icon-180.png","icons/icon-192.png","icons/icon-512.png","index.html","manifest.webmanifest","trip-sheet.jpg"];
+const version = '4ab189f1790eb2fa9cb7643fe4212a9be5e94dc74774915d72b8206243e9f6d9';
+const files = ["assets/index-CZK60dPh.js","assets/index-CfqQM0Ys.css","assets/roboto-latin-400-normal-068yxgMN.woff","assets/roboto-latin-400-normal-CNwBRw8h.woff2","assets/roboto-latin-500-normal-CC5nhZkh.woff","assets/roboto-latin-500-normal-CkrA1NAy.woff2","assets/trip-sheet-CYNO6NM2.js","icons/icon-180.png","icons/icon-192.png","icons/icon-512.png","index.html","manifest.webmanifest","trip-sheet.jpg"];
 const prefix = `ringistics:${self.registration.scope}:`;
 const cacheName = prefix + version;
 const scope = self.registration.scope;
